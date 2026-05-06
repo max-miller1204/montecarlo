@@ -2,7 +2,7 @@
 
 [![GitHub Actions Build Status](https://github.com/max-miller1204/montecarlo/workflows/CI/badge.svg)](https://github.com/max-miller1204/montecarlo/actions?query=workflow%3ACI)
 [![codecov](https://codecov.io/gh/max-miller1204/montecarlo/branch/main/graph/badge.svg)](https://codecov.io/gh/max-miller1204/montecarlo/branch/main)
-[![Documentation Status](https://readthedocs.org/projects/montecarlo/badge/?version=latest)](https://montecarlo.readthedocs.io/en/latest/?badge=latest)
+[![Documentation Status](https://readthedocs.org/projects/montecarlo-max-miller1204/badge/?version=latest)](https://montecarlo-max-miller1204.readthedocs.io/en/latest/?badge=latest)
 
 A Python package for Monte Carlo simulation of Ising models on arbitrary graphs.
 
@@ -54,7 +54,7 @@ mc = montecarlo.MonteCarlo(ham)
 energies, magnetizations = mc.run(T=2.0, n_samples=10_000, n_burn=200)
 ```
 
-See the [documentation](https://montecarlo.readthedocs.io) for a full user
+See the [documentation](https://montecarlo-max-miller1204.readthedocs.io) for a full user
 guide and API reference.
 
 ## Running the tests
